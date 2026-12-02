@@ -15,7 +15,7 @@ def download_new_system(children_download_new_system,
     process_label.grid(row=2, column=0, padx=20, pady=5)
     ftp_server = connect_to_ftp()
     path_download_new_system = Path(f'{letter_path["text"]}')
-    path_dir_system_on_ftp = 'updates//SYSTEM'
+    path_dir_system_on_ftp = 'SYSTEM'
     os.chdir(path_download_new_system)
 
     if ftp_server:

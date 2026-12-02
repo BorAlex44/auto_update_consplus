@@ -9,7 +9,7 @@ import tkinter as tk
 def connect_to_ftp():
     ftp = FTP()
     host_name = 'upd.inform44.ru'
-    login = 'Inform'
+    login = 'inform'
     passwd = 'service'
     try:
         ftp.connect(host_name, 21)

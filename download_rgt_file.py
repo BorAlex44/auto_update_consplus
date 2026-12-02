@@ -7,7 +7,8 @@ def download_rgt_file():
     path_save_rgt = 'E:\\ConsPlus\\RGT\\'
     os.chdir(path_save_rgt)
     if ftp_server:
-        ftp_server.cwd('updates//rgt')
+        ftp_server.cwd('rgt')
+        #ftp_server.cwd('updates//rgt')
         with open('CONS265.RGT', 'wb') as local_file:
             response = ftp_server.retrbinary('RETR CONS265.RGT', local_file.write)
             if response.startswith('226'):  # Transfer complete

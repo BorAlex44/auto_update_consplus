@@ -9,7 +9,7 @@ from base_app import create_children_window, determining_date, create_progressba
 
 
 def updates_for_sud(children_window_updates_for_sud, label_where_from, label_where, button_star_copy):
-    base_names = ['ARB', 'CJI', 'CMB', 'DOF', 'INT', 'LAW', 'OTN', 'PDR', 'PGU', 'PKG', 'PKP',
+    base_names = ['ARB', 'CJI', 'CMB', 'DOF', 'LAW', 'OTN', 'PDR', 'PGU', 'PKG', 'PKP',
                   'PKS', 'PPVS', 'PSG', 'PSP', 'PTS', 'QSOV', 'REXP265', 'RGSS', 'RLAW265', 'SIP', 'SOCN',
                   'SODV', 'SOPV', 'SOSB', 'SOSK', 'SOSZ', 'SOUG', 'SOUR', 'STR', 'PRJB', 'SOKI', 'PAS', 'KSOJ001',
                   'KSOJ002', 'KSOJ003', 'KSOJ004', 'KSOJ005', 'KSOJ006', 'KSOJ007', 'KSOJ008', 'KSOJ009', 'SOAS',

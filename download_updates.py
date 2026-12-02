@@ -9,7 +9,7 @@ from base_app import download_arch, create_progressbar, get_data_archive, connec
 
 
 def download_updates():
-    path_ftp_update = 'updates//3000'
+    path_ftp_update = '3000'
     ftp_server = connect_to_ftp()
     arch_list_on_disc = []
     path_save_archives = Path('E:\\ConsPlus\\Arch_update\\')
